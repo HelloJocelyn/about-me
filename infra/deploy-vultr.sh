@@ -7,8 +7,8 @@ set -euo pipefail
 #
 # Overridable via env: REPO_DIR, SERVICE
 
-REPO_DIR="${REPO_DIR:-/opt/learntogether}"
-SERVICE="${SERVICE:-learntogether-backend}"
+REPO_DIR="${REPO_DIR:-/opt/about-me}"
+SERVICE="${SERVICE:-about-me-backend}"
 BACKEND_DIR="$REPO_DIR/backend"
 
 echo "==> [1/4] Pulling latest code"

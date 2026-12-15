@@ -1,6 +1,6 @@
-# LearnTogether — Product Overview
+# about-me — Product Overview
 
-LearnTogether is a lightweight web app for a study group. Members scan a QR code, check in for the day's session, join a shared video meeting, and see how consistently the group shows up. Organizers manage the roster, attendance history, and the rules that decide what counts as an on-time check-in.
+about-me is a lightweight web app for a study group. Members scan a QR code, check in for the day's session, join a shared video meeting, and see how consistently the group shows up. Organizers manage the roster, attendance history, and the rules that decide what counts as an on-time check-in.
 
 The UI is available in **English, Chinese, and Japanese**, and is installable as a **Progressive Web App** (manifest + service worker).
 

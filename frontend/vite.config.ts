@@ -18,9 +18,9 @@ export default defineConfig(({ mode }) => {
           enabled: false,
         },
         manifest: {
-          name: 'LearnTogether',
-          short_name: 'LearnTogether',
-          description: 'Learn together — attendance, members, and sessions.',
+          name: 'about-me',
+          short_name: 'about-me',
+          description: 'About me — attendance, members, and sessions.',
           theme_color: '#1f6feb',
           background_color: '#ffffff',
           display: 'standalone',

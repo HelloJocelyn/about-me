@@ -6,7 +6,7 @@
 #   bash scripts/db-migrate.sh
 #
 # Optional environment overrides:
-#   LEARNTOGETHER_ROOT   Repo root (default: parent directory of scripts/)
+#   ABOUT_ME_ROOT   Repo root (default: parent directory of scripts/)
 #   DB_FILE              Full path to SQLite file (default: $ROOT/backend/app.db)
 #   APP_ENV              Passed through to Python (default: production)
 #   CHECKIN_TZ           Default: Asia/Tokyo
@@ -17,7 +17,7 @@
 
 set -euo pipefail
 
-ROOT="${LEARNTOGETHER_ROOT:-$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)}"
+ROOT="${ABOUT_ME_ROOT:-$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)}"
 PY="${ROOT}/backend/.venv/bin/python"
 DB_FILE="${DB_FILE:-${ROOT}/backend/app.db}"
 

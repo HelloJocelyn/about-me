@@ -17,7 +17,7 @@ Create `.deploy.env` in the repo root (gitignored):
 
 ```bash
 DEPLOY_HOST=root@YOUR_VULTR_IP       # or an alias from ~/.ssh/config
-# DEPLOY_REPO_DIR=/opt/learntogether
+# DEPLOY_REPO_DIR=/opt/about-me
 # DEPLOY_WEB_ROOT=/var/www/benkyo.online
 # DEPLOY_BUILD=build:full            # default is build:lite
 ```
@@ -32,13 +32,13 @@ Run on the server (adjust paths if you change `DEPLOY_REPO_DIR`).
 
    ```bash
    sudo apt update && sudo apt install -y git python3 python3-venv rsync nginx
-   sudo git clone https://github.com/HelloJocelyn/LearnTogether.git /opt/learntogether
+   sudo git clone https://github.com/HelloJocelyn/about-me.git /opt/about-me
    ```
 
 2. **Backend environment**
 
    ```bash
-   cd /opt/learntogether/backend
+   cd /opt/about-me/backend
    python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
    cp .env.example .env && nano .env
    ```
@@ -48,9 +48,9 @@ Run on the server (adjust paths if you change `DEPLOY_REPO_DIR`).
 3. **systemd service**
 
    ```bash
-   sudo cp /opt/learntogether/infra/learntogether-backend.service /etc/systemd/system/
+   sudo cp /opt/about-me/infra/about-me-backend.service /etc/systemd/system/
    sudo systemctl daemon-reload
-   sudo systemctl enable --now learntogether-backend
+   sudo systemctl enable --now about-me-backend
    curl http://127.0.0.1:8000/api/health
    ```
 
@@ -75,8 +75,8 @@ LiveKit is not installed on the server, so `/meeting` will not connect until you
 
 | Symptom | Check |
 |---------|-------|
-| Backend check fails | `journalctl -u learntogether-backend -n 50` |
+| Backend check fails | `journalctl -u about-me-backend -n 50` |
 | `/api/...` returns 404 via the site | nginx `proxy_pass` has a trailing slash |
 | Photo upload returns 413 | `client_max_body_size` missing in nginx |
 | Page refresh on `/statistics` gives 404 | nginx `try_files` lacks the `/index.html` fallback |
-| `git pull` fails on server | Local edits on the server; `git status` in `/opt/learntogether` |
+| `git pull` fails on server | Local edits on the server; `git status` in `/opt/about-me` |

@@ -1,4 +1,4 @@
--- LearnTogether SQLite schema (reference DDL for app/models.py).
+-- about-me SQLite schema (reference DDL for app/models.py).
 --
 -- Runtime DB is created/updated by SQLAlchemy Base.metadata.create_all() plus
 -- lightweight ALTERs in app/db.py.init_db() for older databases.

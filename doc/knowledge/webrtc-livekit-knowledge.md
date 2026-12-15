@@ -1,6 +1,6 @@
 # WebRTC & LiveKit knowledge
 
-Notes on real-time video concepts used in LearnTogether (in-app meetings via LiveKit SFU).
+Notes on real-time video concepts used in about-me (in-app meetings via LiveKit SFU).
 
 ## SFU — Selective Forwarding Unit
 
@@ -18,7 +18,7 @@ Carol ──upload──► SFU ──forward──► Alice, Bob
 | **SFU** | Everyone sends one stream to the server; server forwards to others | Server does more work; clients stay lightweight |
 | **MCU** | Server mixes all streams into one combined video | Heavy server CPU; less layout flexibility |
 
-LearnTogether uses **LiveKit as an SFU** (`frontend/src/webrtc/livekitMeeting.ts`, `backend/app/meeting_live.py`). Legacy mesh code in `frontend/src/webrtc/meetingMesh.ts` is not used.
+about-me uses **LiveKit as an SFU** (`frontend/src/webrtc/livekitMeeting.ts`, `backend/app/meeting_live.py`). Legacy mesh code in `frontend/src/webrtc/meetingMesh.ts` is not used.
 
 ---
 
@@ -83,7 +83,7 @@ Rough flow:
 3. **Connectivity checks** — test candidate pairs
 4. **Send media** — over the winning UDP path (or TCP fallback)
 
-In LearnTogether local dev:
+In about-me local dev:
 
 - Signaling: `ws://localhost:7880` (Vite proxies `/livekit` → `7880`)
 - Media: UDP **7882** in `--dev` mode (see [Local vs production ports](#local-vs-production-ports))
@@ -163,7 +163,7 @@ LiveKit’s sample config uses a wide range (e.g. 50000–60000). Guidance: rang
 
 ---
 
-## Quick reference (LearnTogether)
+## Quick reference (about-me)
 
 | Piece | In this project |
 |-------|-----------------|

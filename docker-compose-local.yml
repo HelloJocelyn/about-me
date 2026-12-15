@@ -4,7 +4,7 @@ version: "3.9"
 services:
   livekit:
     image: livekit/livekit-server:latest
-    container_name: learntogether-livekit-local
+    container_name: about-me-livekit-local
     command: --dev --bind 0.0.0.0 --node-ip 127.0.0.1
     ports:
       - "7880:7880"                     # HTTP/WebSocket signaling

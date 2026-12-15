@@ -30,7 +30,7 @@ Runtime data defaults to `intelligence/data/study.db` and vector index files nex
 
 ## Setup
 
-From the **repository root** (`LearnTogether/`):
+From the **repository root** (`about-me/`):
 
 ```bash
 python3 -m venv intelligence/.venv
