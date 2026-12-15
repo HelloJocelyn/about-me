@@ -1,4 +1,4 @@
-Start all local LearnTogether services (LiveKit, backend, frontend) using `start-local.sh`.
+Start all local about-me services (LiveKit, backend, frontend) using `start-local.sh`.
 
 Steps:
 1. Check that `backend/.venv/bin/uvicorn` and `frontend/node_modules` exist. If not, tell the user what is missing (see README "Local dev") and stop.

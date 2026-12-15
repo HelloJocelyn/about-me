@@ -63,7 +63,7 @@ def _row_to_out(row: Any) -> schemas.DailyHeroOut:
 
 
 def _download_url(url: str) -> bytes:
-  req = urllib.request.Request(url, headers={"User-Agent": "LearnTogether/1.0"})
+  req = urllib.request.Request(url, headers={"User-Agent": "about-me/1.0"})
   with urllib.request.urlopen(req, timeout=120) as resp:
     return resp.read()
 

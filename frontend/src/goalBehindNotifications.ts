@@ -63,7 +63,7 @@ async function showBrowserNotification(title: string, body: string): Promise<voi
         body,
         icon: '/pwa-192.png',
         badge: '/pwa-192.png',
-        tag: 'learnTogether-goals-behind',
+        tag: 'about-me-goals-behind',
       })
       return
     }

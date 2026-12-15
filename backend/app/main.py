@@ -35,7 +35,7 @@ from .db import get_db, init_db
 from .models import AchievementBadge, PracticeSubmission
 
 
-app = FastAPI(title="LearnTogether API")
+app = FastAPI(title="about-me API")
 app.include_router(meeting_live.router)
 logger = logging.getLogger("uvicorn.error")
 

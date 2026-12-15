@@ -1,4 +1,4 @@
-Stop all local LearnTogether services (LiveKit, backend, frontend).
+Stop all local about-me services (LiveKit, backend, frontend).
 
 Steps:
 1. If a background `./start-local.sh` task from this session is still running, stop it with TaskStop. Its trap stops uvicorn, vite, and runs `compose down` for LiveKit.

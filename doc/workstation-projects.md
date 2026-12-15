@@ -4,7 +4,7 @@
 
 | 项目 | 当前状态 | 下一步 |
 | --- | --- | --- |
-| [个人工作站 · LearnTogether](https://github.com/HelloJocelyn/LearnTogether) | 工作站首页沿用已确认的设计；本地开发在 `codex/personal-workstation`，旧自习室保留在 `v1.0.0` | 选一个实际的 Notion 主题，验证笔记更新和大纲状态的读取方式 |
+| [个人工作站 · about-me](https://github.com/HelloJocelyn/about-me) | 工作站首页沿用已确认的设计；本地开发在 `codex/personal-workstation`，旧自习室保留在 `v1.0.0` | 选一个实际的 Notion 主题，验证笔记更新和大纲状态的读取方式 |
 | [视频播放 · video-player](https://github.com/HelloJocelyn/video-player) | 仓库已创建并克隆到本地，方案为 React 前端、Go 后端与独立媒体存储 | 搭出上传一集、保存草稿、发布并播放的完整流程 |
 | [小游戏 · mini-games](https://github.com/HelloJocelyn/mini-games) | 云影修仙已有网页版，现有代码已推送到 `main` | 继续完善网页版并验证一轮试玩，再决定小程序版的范围 |
 | [认证中心 · auth-center](https://github.com/HelloJocelyn/auth-center) | 仓库已创建并克隆到本地，计划用 Rust、Axum 和 Tokio | 用两个测试应用验证统一登录、退出和权限隔离 |

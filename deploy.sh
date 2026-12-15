@@ -9,7 +9,7 @@ set -euo pipefail
 #
 # Config (env vars, or a gitignored .deploy.env next to this script):
 #   DEPLOY_HOST      required, SSH target, e.g. root@203.0.113.5 or an alias from ~/.ssh/config
-#   DEPLOY_REPO_DIR  optional, repo path on the server (default /opt/learntogether)
+#   DEPLOY_REPO_DIR  optional, repo path on the server (default /opt/about-me)
 #   DEPLOY_WEB_ROOT  optional, nginx root on the server (default /var/www/benkyo.online);
 #                    the SSH user must be able to write to it
 #   DEPLOY_BRANCH    optional, branch the server tracks (default main)
@@ -23,7 +23,7 @@ if [ -f .deploy.env ]; then
 fi
 
 DEPLOY_HOST="${DEPLOY_HOST:-}"
-DEPLOY_REPO_DIR="${DEPLOY_REPO_DIR:-/opt/learntogether}"
+DEPLOY_REPO_DIR="${DEPLOY_REPO_DIR:-/opt/about-me}"
 DEPLOY_WEB_ROOT="${DEPLOY_WEB_ROOT:-/var/www/benkyo.online}"
 DEPLOY_BRANCH="${DEPLOY_BRANCH:-main}"
 DEPLOY_BUILD="${DEPLOY_BUILD:-build:lite}"

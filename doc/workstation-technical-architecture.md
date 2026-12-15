@@ -6,7 +6,7 @@
 
 | 仓库 | 技术栈 | 运行边界 |
 | --- | --- | --- |
-| `HelloJocelyn/LearnTogether` | Vite，当前前端沿用确认过的 HTML，后续按功能迁入 React + TypeScript；Go `net/http`，业务数据计划用 SQLite | 私人工作站。应用和 API 由同一私有入口保护，数据库留在服务端 |
+| `HelloJocelyn/about-me` | Vite，当前前端沿用确认过的 HTML，后续按功能迁入 React + TypeScript；Go `net/http`，业务数据计划用 SQLite | 私人工作站。应用和 API 由同一私有入口保护，数据库留在服务端 |
 | `HelloJocelyn/video-player` | React + Vite + TypeScript，Go `net/http` + SQLite 起步 | 独立公开站。上传和发布 API 受保护，视频放对象存储或托管视频平台 |
 | `HelloJocelyn/mini-games` | 云影修仙现有网页版，新共享逻辑优先 TypeScript | 网页独立公开发布，小程序独立发版，Go 服务按联网功能需要再加 |
 | `HelloJocelyn/auth-center` | Rust + Axum + Tokio，使用成熟的 OIDC 实现 | 独立登录域名和数据库，为已注册应用提供统一登录 |
@@ -24,7 +24,7 @@ flowchart LR
     Game -. "按需接入账号" .-> Auth
 ```
 
-GitHub 可见性与运行环境的访问权限分别管理。现有 LearnTogether 是公开源码仓库，推送工作站分支前确认源码可公开。Notion 密钥、实际学习内容、账本和数据库文件留在私有环境。当前 Go 服务仅供本机开发，无内置登录，正式部署前须保护工作站页面和 API。
+GitHub 可见性与运行环境的访问权限分别管理。现有 about-me（原 LearnTogether）是公开源码仓库，推送工作站分支前确认源码可公开。Notion 密钥、实际学习内容、账本和数据库文件留在私有环境。当前 Go 服务仅供本机开发，无内置登录，正式部署前须保护工作站页面和 API。
 
 ## 个人工作站实现
 

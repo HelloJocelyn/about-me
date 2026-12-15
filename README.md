@@ -1,4 +1,4 @@
-# LearnTogether Monorepo (Vite + FastAPI + SQLite)
+# about-me Monorepo (Vite + FastAPI + SQLite)
 
 Personal workstation development on `codex/personal-workstation` is covered in
 the [product design](doc/workstation-product-design.md) and
@@ -16,7 +16,7 @@ Monorepo with:
 
 This project is split into **two publishable editions**. The intended model is **two builds, two deploys**: separate artifacts (and typically separate images or hosts) per edition, not one install that toggles features at runtime.
 
-### LearnTogether Lite (current)
+### about-me Lite (current)
 
 **Lite is the edition this repository implements today.** It includes everything currently documented and shipped here, for example:
 
@@ -29,7 +29,7 @@ This project is split into **two publishable editions**. The intended model is *
 - Progressive Web App (manifest + service worker) as configured in the frontend
 - Deploy paths in this README (Docker, EC2 scripts)
 
-### LearnTogether Full
+### about-me Full
 
 **Full** builds add features on top of Lite. Implemented so far:
 

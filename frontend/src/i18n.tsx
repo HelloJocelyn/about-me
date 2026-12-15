@@ -6,7 +6,7 @@ type Dict = Record<string, string>
 
 const dictionaries: Record<Lang, Dict> = {
   en: {
-    'nav.title': 'Learn together',
+    'nav.title': 'About me',
     'nav.home': 'Home',
     'nav.statistics': 'Statistics',
     'nav.members': 'Members',
@@ -224,7 +224,7 @@ const dictionaries: Record<Lang, Dict> = {
     'settings.goalsNotifySentInApp': 'In-app reminder shown.',
     'settings.goalsNotifyError': 'Could not load goals or show the notification.',
     'settings.goalsNotifyInAppNote':
-      'On iPhone / iPad and other installed (“Add to Home Screen”) apps, reminders appear as an in-bar inside LearnTogether instead of lock-screen banners. Loading goals still talks to your server.',
+      'On iPhone / iPad and other installed (“Add to Home Screen”) apps, reminders appear as an in-bar inside about-me instead of lock-screen banners. Loading goals still talks to your server.',
     'settings.goalsNotifyFullEdition':
       'Goals could not be loaded because the backend is Lite edition or blocked that API (HTTP 403). Set APP_EDITION=full where the API runs.',
     'settings.goalsNotifyErrorDetail': '{detail}',
