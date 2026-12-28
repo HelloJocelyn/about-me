@@ -75,7 +75,7 @@ about-me is a small web app for a study group: **QR-based join**, **check-ins** 
 ## Frontend features
 
 - **Routes** (`App.tsx`): `/` Home, `/join` Join, `/meeting` in-app video (LiveKit SFU), `/statistics`, `/members`, `/settings`, `/attendance/import`. Unknown paths redirect to `/`.
-- **Home**: Check-in, member picker / registration (three-part name), optional daily hero, **Join meeting** (LiveKit SFU after real check-in), optional **Zoom manual join** via `ZoomManualJoin` + server/env Zoom hints. Displays recent check-ins and join QR behavior per product docs in `README.md`.
+- **Home**: Check-in, member picker / registration (three-part name), optional daily hero, **Join meeting** (LiveKit SFU after real check-in), optional **Zoom manual join** via `ZoomManualJoin` + server/env Zoom hints. Displays recent check-ins and join QR behavior per product docs in `doc/study-room-legacy.md`.
 - **Join**: Lightweight path: nickname → `POST /api/checkins` → on real check-in, `POST /api/meetings/join` → navigate to `/meeting` with LiveKit token in router state.
 - **Meeting** (`WebRTCMeeting.tsx`): Connects via `livekit-client` (`livekitMeeting.ts`); URL resolved by `utils/livekitUrl.ts` (dev/proxy: same-origin `/livekit`; optional `VITE_LIVEKIT_URL` / `VITE_LIVEKIT_USE_PROXY`).
 - **Statistics**: Uses check-in listing / analytics components for ranges and “today” views (see `CheckinAnalytics.tsx`).
@@ -93,4 +93,4 @@ about-me is a small web app for a study group: **QR-based join**, **check-ins** 
 - Check-in date filtering uses both stored `checkin_date_local` and UTC `created_at` for compatibility (see `list_checkins_range` in `crud.py`).
 - Prefer **minimal, task-scoped changes**; avoid unrelated refactors unless requested.
 
-When in doubt, **`README.md`** has user-facing setup, deploy, and check-in window documentation; this file is the **machine-oriented** counterpart for agents.
+When in doubt, **`doc/study-room-legacy.md`** has user-facing setup, deploy, and check-in window documentation (the root `README.md` describes the directory layout); this file is the **machine-oriented** counterpart for agents.
